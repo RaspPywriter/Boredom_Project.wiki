@@ -2,7 +2,7 @@ There are several files that are often used in a flask/jinja2 application - thes
 
 1. app.py (main program that has the @routes in it)
 
-2. _init_.py
+2. \_init\_.py
 
 3. base.html
 
